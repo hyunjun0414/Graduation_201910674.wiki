@@ -9,3 +9,6 @@
 
 ### 3주차
 - 10/06 : python을 이용 한국음식정보 크롤링 (https://github.com/hyunjun0414/Graduation_crawling)
+
+### 4주차
+- 10/12 : 알레르기 유발 음식정보 크롤링 (https://github.com/hyunjun0414/Graduation_crawling)
