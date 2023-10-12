@@ -5,10 +5,12 @@
 - 9/21 : flutter에서 메뉴판 촬영을 위한 카메라 기능구현
 
 ### 2주차
-- 9/25 : google cloud vision API를 이용 텍스트 추출 기능구현
+- 9/25 : google cloud vision API 이용 텍스트 추출 기능 구현
 
 ### 3주차
-- 10/06 : python을 이용 한국음식정보 크롤링 (https://github.com/hyunjun0414/Graduation_crawling)
+- 10/06 : python 이용 한국음식정보 크롤링 (https://github.com/hyunjun0414/Graduation_crawling)
 
 ### 4주차
 - 10/12 : 알레르기 유발 음식정보 크롤링 (https://github.com/hyunjun0414/Graduation_crawling)
+          현재 카메라로 찍은 텍스트를 데이터베이스에서 가져오는 것에 문제가 있어 추후 코드 수정 예정 
+
