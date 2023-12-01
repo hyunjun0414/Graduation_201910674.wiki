@@ -33,4 +33,4 @@
 
 ### 13주차
 - 12/01 : 앱 아이콘 제작과 스플레시이미지(앱 실행시 로드화면)제작하여 적용
-![ezgif com-video-to-gif](https://github.com/hyunjun0414/Graduation_201910674/assets/80450602/e03219e9-4d0a-47c0-a9d9-a1a1a358a1ba)
+![ezgif com-video-to-gif](https://github.com/hyunjun0414/Graduation_201910674/assets/80450602/1ceb4af1-a028-41dc-9e34-d128e69c89c8)
