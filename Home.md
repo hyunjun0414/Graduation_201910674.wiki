@@ -32,5 +32,5 @@
 - 11/22 : 사용자가 원하는 언어를 선택하여 그 언어에 맞게 데이터를 제공 현재 중국어,일본어,영어 선택가능
 
 ### 13주차
-- 12/01 : 앱 아이콘제작과 스플레시이미지(앱 실행시 로드화면)제작하여 적용
-https://github.com/hyunjun0414/Graduation_201910674/assets/80450602/bfcce4a4-c22c-44d2-ba26-98b17170e843
+- 12/01 : 앱 아이콘 제작과 스플레시이미지(앱 실행시 로드화면)제작하여 적용
+![ezgif com-video-to-gif](https://github.com/hyunjun0414/Graduation_201910674/assets/80450602/e03219e9-4d0a-47c0-a9d9-a1a1a358a1ba)
