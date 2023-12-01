@@ -33,4 +33,7 @@
 
 ### 13주차
 - 12/01 : 앱 아이콘 제작과 스플레시이미지(앱 실행시 로드화면)제작하여 적용
+
+![크기변환 MenuMateSplash](https://github.com/hyunjun0414/Graduation_201910674/assets/80450602/b67bfd94-c6be-43bd-b812-c98ad0c69854)
+![크기변환 ManuMateIcon](https://github.com/hyunjun0414/Graduation_201910674/assets/80450602/759fc046-2bb8-4b67-a302-ffb6831a1e4c)
 ![ezgif com-video-to-gif](https://github.com/hyunjun0414/Graduation_201910674/assets/80450602/1ceb4af1-a028-41dc-9e34-d128e69c89c8)
